@@ -97,12 +97,4 @@ The project report shows total revenue of **$157,890 from male customers** and *
 └── README.md
 ```
 
-## Notes
 
-- The source data is customer shopping behavior data; follow the dataset's terms and avoid publishing personal or sensitive data without authorization.
-- `purchase_frequency_days` is an approximate mapping from frequency labels to days, not an observed transaction interval.
-- The notebook and report document analysis choices; results can vary if the source data or cleaning logic changes.
-
-## License
-
-No license is included in the supplied project files. Add a `LICENSE` file if you want to specify reuse terms for your code and other materials. Confirm that the dataset and report can be redistributed before publishing them in a public repository.
