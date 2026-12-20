@@ -12,6 +12,9 @@ This project examines purchasing patterns, customer segments, product preference
 - Do subscribers and non-subscribers differ in average spend and revenue?
 - How are customers distributed across new, returning, and loyal segments?
 - Which products are most frequently purchased within each category?
+## Dashboard
+
+![Customer shopping behavior dashboard](customer_shopping.png)
 
 ## Project Files
 
